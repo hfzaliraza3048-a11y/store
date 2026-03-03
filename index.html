@@ -1,0 +1,907 @@
+﻿<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARO Store | پریمیم ٹوپیاں اور عطر</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="splash-screen">
+        <div class="splash-content">
+            <h1 class="english-text splash-logo">ARO Store</h1>
+            <p class="splash-tagline">خوشبو اور وقار کا حسین سنگم</p>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-top">
+                <span><i class="fas fa-phone-alt"></i> +92 300 1234567</span>
+                <span><i class="fas fa-envelope"></i> info@arostore.com</span>
+            </div>
+            <div class="social-top">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header id="header">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <a href="#">
+                    <img src="images/aro_store_premium_logo.png" alt="ARO Store Premium Logo">
+                </a>
+            </div>
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="active">ہوم</a></li>
+
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">ہماری کلیکشن <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#products">پریمیم مصنوعات</a>
+                            <a href="#packages">ایکسکلوسیو پیکجز</a>
+                            <a href="#services">ہماری سروسز</a>
+                        </div>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">ہمارے بارے میں <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#about">کمپنی پروفائل</a>
+                            <a href="#team">ہماری ٹیم</a>
+                            <a href="#testimonials">کسٹمرز کی آراء</a>
+                        </div>
+                    </li>
+
+                    <li><a href="#faq">سوالات</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-icon" id="mobile-menu-icon"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section id="hero">
+        <!-- Abstract glowing background elements -->
+        <div class="hero-bg-glow glow-1"></div>
+        <div class="hero-bg-glow glow-2"></div>
+
+        <div class="container hero-container">
+            <!-- Left Side: Content -->
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1500">
+                <div class="hero-badge">نئی کلیکشن لائیو ہے</div>
+                <h1 dir="ltr">Elevate Your Presence with <br><span class="english-text gradient-text"
+                        style="font-size: 1.1em; letter-spacing: 2px;">ARO Store</span></h1>
+                <p>ہماری اعلیٰ معیار کی ٹوپیوں اور مسحور کن عطر کے استعمال سے اپنی شخصیت کو مزید پراثر بنائیں۔ روایات،
+                    جدت، اور شاندار وقار کا بہترین امتزاج جو خاص آپ کے لیے تیار کیا گیا ہے۔</p>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number english-text">10K+</span>
+                        <span class="stat-text">مطمئن کسٹمرز</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number english-text">50+</span>
+                        <span class="stat-text">پریمیم ورائٹی</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number english-text">4.9</span>
+                        <span class="stat-text"><i class="fas fa-star text-gold"></i> ریٹنگز</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">شاپ ناؤ <i class="fas fa-arrow-left"
+                            style="margin-right: 10px;"></i></a>
+                    <a href="#" id="openVideoBtn" class="btn btn-outline">پریمیم کلیکشن <i class="fas fa-images"
+                            style="margin-right: 10px;"></i></a>
+                </div>
+            </div>
+
+            <!-- Right Side: Visuals -->
+            <div class="hero-visuals" data-aos="fade-left" data-aos-duration="1500" data-aos-delay="200">
+                <!-- Main Image -->
+                <div class="main-visual-wrapper">
+                    <img src="images/premium_perfume_2.png" alt="Royal Oudh Perfume" class="main-hero-img">
+                </div>
+
+                <!-- Floating Elements -->
+                <div class="floating-img-wrapper" data-aos="fade-up" data-aos-delay="800">
+                    <img src="images/premium_cap_3.png" alt="Turkish Cap" class="floating-img">
+                </div>
+
+                <!-- Glassmorphism Quality Badge -->
+                <div class="trust-badge glass-panel" data-aos="zoom-in" data-aos-delay="1000">
+                    <div class="badge-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="badge-text">
+                        <strong>100% پریمیم کوالٹی</strong>
+                        <span>گارنٹی کے ساتھ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The ticker has been moved below Services -->
+    <section id="services" class="section-padding" style="position: relative;">
+        <div class="container">
+            <div class="section-title" data-aos="fade-down">
+                <h2 class="gradient-text">ہماری سروسز</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="services-grid premium-services">
+                <div class="service-card glass-panel premium-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-glow-border"></div>
+                    <div class="service-content-inner">
+                        <div class="icon-wrapper"><i class="fas fa-truck-fast"></i></div>
+                        <h3>تیز ڈلیوری</h3>
+                        <p>پورے ملک میں انتہائی کم وقت میں محفوظ ڈلیوری کی سہولت۔</p>
+                    </div>
+                </div>
+                <div class="service-card glass-panel premium-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-glow-border"></div>
+                    <div class="service-content-inner">
+                        <div class="icon-wrapper"><i class="fas fa-gem"></i></div>
+                        <h3>اعلیٰ معیار</h3>
+                        <p>پریمیم کوالٹی کی مصنوعات جو آپ کے معیار پر پورا اتریں۔</p>
+                    </div>
+                </div>
+                <div class="service-card glass-panel premium-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-glow-border"></div>
+                    <div class="service-content-inner">
+                        <div class="icon-wrapper"><i class="fas fa-headset"></i></div>
+                        <h3>24/7 کسٹمر سپورٹ</h3>
+                        <p>ہمارا عملہ آپ کی رہنمائی کے لیے ہر وقت موجود ہے۔</p>
+                    </div>
+                </div>
+                <!-- New Service Added for a 4 Column Grid -->
+                <div class="service-card glass-panel premium-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="service-glow-border"></div>
+                    <div class="service-content-inner">
+                        <div class="icon-wrapper"><i class="fas fa-shield-halved"></i></div>
+                        <h3>محفوظ پیکنگ</h3>
+                        <p>آپ کے آرڈرز کی 100٪ محفوظ اور پریمیم درجے کی پیکنگ۔</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Box Slideshow Offers Section -->
+    <section class="offer-slideshow-section bg-darker">
+        <div class="container">
+            <div class="offer-slider-container" id="offer-slider-container" dir="ltr">
+                <!-- Javascript will inject the rotating offer boxes here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-title" data-aos="fade-down">
+                <h2 class="gradient-text">ہماری مصنوعات</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-img">
+                        <img src="images/premium_cap_1.png" alt="Black Islamic Cap">
+                    </div>
+                    <div class="product-info">
+                        <h3>برانڈڈ بلیک اسلامک کیپ</h3>
+                        <div class="price">Rs. 3,500</div>
+                        <button class="btn btn-primary btn-full">کارٹ میں شامل کریں <i
+                                class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-img">
+                        <img src="images/premium_cap_2.png" alt="Omani Islamic Cap">
+                    </div>
+                    <div class="product-info">
+                        <h3>پریمیم عمانی اسلامک کیپ</h3>
+                        <div class="price">Rs. 4,500</div>
+                        <button class="btn btn-primary btn-full">کارٹ میں شامل کریں <i
+                                class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-img">
+                        <img src="images/premium_cap_3.png" alt="Turkish Skull Cap">
+                    </div>
+                    <div class="product-info">
+                        <h3>ہینڈ میڈ ٹرکش کیپ</h3>
+                        <div class="price">Rs. 5,000</div>
+                        <button class="btn btn-primary btn-full">کارٹ میں شامل کریں <i
+                                class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-img">
+                        <img src="images/premium_perfume_1.png" alt="Oud Attar">
+                    </div>
+                    <div class="product-info">
+                        <h3>عودِ دربار (عطر)</h3>
+                        <div class="price">Rs. 3,500</div>
+                        <button class="btn btn-primary btn-full">کارٹ میں شامل کریں <i
+                                class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="product-img">
+                        <img src="images/premium_perfume_2.png" alt="Royal Musk Attar">
+                    </div>
+                    <div class="product-info">
+                        <h3>رائل مشک</h3>
+                        <div class="price">Rs. 2,800</div>
+                        <button class="btn btn-primary btn-full">کارٹ میں شامل کریں <i
+                                class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="product-img">
+                        <img src="images/premium_perfume_3.png" alt="Premium Musk Perfume">
+                    </div>
+                    <div class="product-info">
+                        <h3>عنبر العود / جنت الفردوس</h3>
+                        <div class="price">Rs. 4,000</div>
+                        <button class="btn btn-primary btn-full">کارٹ میں شامل کریں <i
+                                class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" class="section-padding">
+        <div class="container">
+            <div class="section-title" data-aos="fade-down">
+                <h2 class="gradient-text">ہمارے پریمیم پیکجز</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="packages-grid">
+                <!-- Caps Packages -->
+                <div class="package-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pkg-icon-wrapper"><i class="fas fa-star"></i></div>
+                    <div class="pkg-header">
+                        <h3>بیسک کیپ پیکج</h3>
+                        <div class="pkg-price">Rs. 2,000</div>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ۱x عام اسلامک کیپ</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> کاٹن فیبرک</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ڈلیوری چارجز لاگو</span></li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">منتخب کریں</button>
+                </div>
+                <div class="package-card gold-border" data-aos="fade-up" data-aos-delay="200">
+                    <div class="popular-tag">مقبول ترین</div>
+                    <div class="pkg-icon-wrapper"><i class="fas fa-crown"></i></div>
+                    <div class="pkg-header">
+                        <h3>پریمیم کیپ پیکج</h3>
+                        <div class="pkg-price">Rs. 4,500</div>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ۲x پریمیم ڈیزائن کیپس</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ہائی کوالٹی فیبرک</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> فری ڈلیوری</span></li>
+                    </ul>
+                    <button class="btn btn-primary btn-full">منتخب کریں</button>
+                </div>
+                <div class="package-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pkg-icon-wrapper"><i class="fas fa-gem"></i></div>
+                    <div class="pkg-header">
+                        <h3>رائل کیپ پیکج</h3>
+                        <div class="pkg-price">Rs. 7,000</div>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ۳x امپورٹڈ رائل کیپس</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> گفٹ باکس پیکنگ</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> فری ڈلیوری</span></li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">منتخب کریں</button>
+                </div>
+
+                <!-- Perfumes Packages -->
+                <div class="package-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="pkg-icon-wrapper"><i class="fas fa-leaf"></i></div>
+                    <div class="pkg-header">
+                        <h3>سٹارٹر عطر پیکج</h3>
+                        <div class="pkg-price">Rs. 1,500</div>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ۱x عطر (6ml)</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> درمیانی خوشبو</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ڈلیوری چارجز لاگو</span></li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">منتخب کریں</button>
+                </div>
+                <div class="package-card gold-border" data-aos="fade-up" data-aos-delay="500">
+                    <div class="popular-tag">مقبول ترین</div>
+                    <div class="pkg-icon-wrapper"><i class="fas fa-award"></i></div>
+                    <div class="pkg-header">
+                        <h3>گولڈ عطر پیکج</h3>
+                        <div class="pkg-price">Rs. 3,500</div>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ۲x پریمیم عطر (12ml)</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> دیرپا خوشبو</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> فری ڈلیوری</span></li>
+                    </ul>
+                    <button class="btn btn-primary btn-full">منتخب کریں</button>
+                </div>
+                <div class="package-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="pkg-icon-wrapper"><i class="fas fa-chess-king"></i></div>
+                    <div class="pkg-header">
+                        <h3>پلاٹینم عطر پیکج</h3>
+                        <div class="pkg-price">Rs. 6,000</div>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle text-gold"></i><span> ۳x رائل عطر کلیکشن</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> پریمیم کرسٹل بوتل</span></li>
+                        <li><i class="fas fa-check-circle text-gold"></i><span> فری ڈلیوری</span></li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">منتخب کریں</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="section-padding bg-darker" style="position: relative; overflow: hidden;">
+        <!-- Abstract Glow for About Section -->
+        <div class="hero-bg-glow glow-2"
+            style="top: 10%; right: 10%; background: radial-gradient(circle, rgba(229,193,88,0.1) 0%, transparent 70%);">
+        </div>
+        <div class="hero-bg-glow glow-1"
+            style="bottom: 10%; left: 0; background: radial-gradient(circle, rgba(229,193,88,0.05) 0%, transparent 60%);">
+        </div>
+
+        <div class="container" data-aos="fade-up">
+            <div class="section-title">
+                <h2 class="gradient-text">برانڈ کی کہانی</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="about-hero-grid">
+                <!-- Text Content -->
+                <div class="about-hero-text" data-aos="fade-left">
+                    <h3 class="about-subtitle">خوشبو اور وقار کا خوبصورت سنگم</h3>
+                    <p class="about-primary-desc">
+                        <strong class="english-text text-gold">ARO Store</strong> کا آغاز صرف ایک کاروبار کے طور پر
+                        نہیں، بلکہ ایک سوچ کے طور پر ہوا۔ ہماری سوچ یہ ہے کہ ہر انسان کو اپنے لباس اور خوشبو سے ایک
+                        منفرد پہچان ملنی چاہیے۔ ہم دنیا بھر سے بہترین عطر اور پریمیم درجے کی اسلامی ٹوپیاں منتخب کر کے
+                        آپ تک پہنچاتے ہیں۔
+                    </p>
+                    <p class="about-secondary-desc">
+                        ہمارا سفر روایات سے محبت اور معیار سے سمجھوتہ نہ کرنے کی بنیاد پر شروع ہوا۔ ہم مانتے ہیں کہ ایک
+                        اچھی خوشبو اور باوقار پہناوا محض ظاہری سجاوٹ نہیں، بلکہ انسان کی شخصیت کا آئینہ ہے۔
+                    </p>
+
+                    <div class="about-mission-vision">
+                        <div class="mv-box glass-panel">
+                            <i class="fas fa-eye text-gold"></i>
+                            <h4>ہمارا وژن</h4>
+                            <p>پاکستان کا سب سے معتبر اور پریمیم اسلامی لائف اسٹائل برانڈ بننا، جہاں روایات اور جدیدیت
+                                یکجا ہوں۔</p>
+                        </div>
+                        <div class="mv-box glass-panel">
+                            <i class="fas fa-bullseye text-gold"></i>
+                            <h4>ہمارا مشن</h4>
+                            <p>صارفین کو 100٪ خالص اور کوالٹی پروڈکٹس فراہم کرنا جو ان کی روزمرہ زندگی میں وقار اور سکون
+                                شامل کریں۔</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Content (Overlapping Images) -->
+                <div class="about-hero-visuals" data-aos="fade-right">
+                    <div class="about-img-main">
+                        <img src="images/about_vision.png" alt="Premium Perfumes">
+                    </div>
+                    <div class="about-img-overlap glass-panel">
+                        <img src="images/about_craft.png" alt="Premium Caps">
+                    </div>
+                    <div class="about-stats-badge glass-panel text-center">
+                        <span class="stat-num english-text">10+</span>
+                        <span class="stat-label">سال کا<br>پریمیم تجربہ</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why Choose Us Horizontal Banner -->
+            <div class="why-choose-banner glass-panel" data-aos="fade-up" data-aos-delay="200">
+                <div class="wcb-item">
+                    <i class="fas fa-gem text-gold"></i>
+                    <div>
+                        <h4>پریمیم کوالٹی</h4>
+                        <p>100٪ گارنٹی کے ساتھ</p>
+                    </div>
+                </div>
+                <div class="wcb-item">
+                    <i class="fas fa-globe-asia text-gold"></i>
+                    <div>
+                        <h4>امپورٹڈ کلیکشن</h4>
+                        <p>دنیا بھر سے منتخب کردہ</p>
+                    </div>
+                </div>
+                <div class="wcb-item">
+                    <i class="fas fa-box-open text-gold"></i>
+                    <div>
+                        <h4>رائل پیکجنگ</h4>
+                        <p>تحفہ دینے کے لیے بہترین</p>
+                    </div>
+                </div>
+                <div class="wcb-item">
+                    <i class="fas fa-leaf text-gold"></i>
+                    <div>
+                        <h4>خالص اجزاء</h4>
+                        <p>کیمیکل سے پاک عطر</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="team" class="section-padding bg-darker overflow-hidden">
+        <div class="container">
+            <div class="section-title" data-aos="fade-down">
+                <h2 class="gradient-text">ہماری پروفیشنل ٹیم</h2>
+                <div class="underline"></div>
+            </div>
+        </div>
+
+        <!-- Full-width Slider Container -->
+        <div class="team-slider-container" dir="ltr">
+            <!-- LTR for smooth left-to-right CSS animation math if needed, though RTL is fine -->
+            <div class="team-slider-track">
+                <!-- Group 1 (Original 6) -->
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_1_1772430792710.png" alt="CEO">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>علی رضا</h3>
+                                <p class="role">بانی / سی ای او</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_2_1772430812510.png" alt="Director">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>عمر طارق</h3>
+                                <p class="role">ڈائریکٹر آپريشنز</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_3_1772430834907.png" alt="Marketing Head">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>حارث مبین</h3>
+                                <p class="role">ہیڈ آف مارکیٹنگ</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_4_1772430885508.png" alt="Sales Lead">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>زین عباس</h3>
+                                <p class="role">پریمیم سیلز لیڈ</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_5_1772430907070.png" alt="Arabic Instructor">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>احمد علی</h3>
+                                <p class="role">سینئر عربک انسٹرکٹر</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_6_1772430946726.png" alt="Quality Control">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>حسن جمیل</h3>
+                                <p class="role">کوالٹی کنٹرول لیڈ</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 2 (Duplicated for Marquee) -->
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_1_1772430792710.png" alt="CEO">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>علی رضا</h3>
+                                <p class="role">بانی / سی ای او</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_2_1772430812510.png" alt="Director">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>عمر طارق</h3>
+                                <p class="role">ڈائریکٹر آپريشنز</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_3_1772430834907.png" alt="Marketing Head">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>حارث مبین</h3>
+                                <p class="role">ہیڈ آف مارکیٹنگ</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_4_1772430885508.png" alt="Sales Lead">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>زین عباس</h3>
+                                <p class="role">پریمیم سیلز لیڈ</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_5_1772430907070.png" alt="Arabic Instructor">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>احمد علی</h3>
+                                <p class="role">سینئر عربک انسٹرکٹر</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card premium-member">
+                    <div class="member-img-wrapper">
+                        <img src="images/team_pro_6_1772430946726.png" alt="Quality Control">
+                        <div class="member-overlay">
+                            <div class="member-info">
+                                <h3>حسن جمیل</h3>
+                                <p class="role">کوالٹی کنٹرول لیڈ</p>
+                            </div>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- End of overflow wrapper -->
+    </section>
+
+    <section id="testimonials" class="section-padding">
+        <div class="container">
+            <div class="section-title" data-aos="fade-down">
+                <h2 class="gradient-text">گاہکوں کی آراء</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-quote-left quote-bg"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="quote-content">
+                        <p class="quote">"اے آر او سٹور (ARO Store) کی ٹوپیاں بہت شاندار ہیں۔ ان کی کوالٹی واقعی پریمیم
+                            ہے
+                            اور پیکنگ بھی بہت زبردست تھی۔ میں نے اپنے دوستوں کو بھی تجویز کیا ہے۔"</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="images/avatar_3.png" alt="محمد احسان"
+                                style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                        </div>
+                        <div class="client-info">
+                            <h4>محمد احسان</h4>
+                            <span>لاہور</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-quote-left quote-bg"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="quote-content">
+                        <p class="quote">"میں نے عودِ دربار عطر منگوایا تھا، اور اس کی خوشبو لاجواب اور دیرپا ہے۔ ان کی
+                            ڈلیوری کی سروس بھی کافی تیز ہے۔ بہت خوشگوار تجربہ رہا!"</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="images/avatar_1.png" alt="عبدالرحیم"
+                                style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                        </div>
+                        <div class="client-info">
+                            <h4>عبدالرحیم</h4>
+                            <span>کراچی</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-quote-left quote-bg"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <div class="quote-content">
+                        <p class="quote">"گولڈ پیکج ایک بہترین تحفہ ہے۔ میں نے اپنے والد کے لیے خریدا اور وہ اسے دیکھ کر
+                            بہت
+                            خوش ہوئے۔ پریمیم کوالٹی کے ساتھ ساتھ قیمت بھی مناسب ہے۔"</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="images/avatar_2.png" alt="اسامہ طارق"
+                                style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                        </div>
+                        <div class="client-info">
+                            <h4>اسامہ طارق</h4>
+                            <span>اسلام آباد</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-title" data-aos="fade-down">
+                <h2 class="gradient-text">عمومی سوالات (FAQ)</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>کیا ڈلیوری پورے پاکستان میں دستیاب ہے؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>جی ہاں، ہم پورے پاکستان میں ڈلیوری کی سہولت فراہم کرتے ہیں۔ عام طور پر آرڈر 3 سے 5 کام کے
+                            دنوں میں پہنچ جاتا ہے۔</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>کیا عطر خالص اور الکحل سے پاک ہیں؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>بالکل! ہمارے تمام عطر 100% الکحل سے پاک اور بہترین اجزاء سے تیار کردہ خالص خوشبوؤں پر مشتمل
+                            ہیں۔</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>اگر پروڈکٹ پسند نہ آئے تو کیا واپسی ممکن ہے؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>ہماری 7 دن کی ریٹرن اور ایکسچینج پالیسی ہے۔ اگر پروڈکٹ استعمال نہیں کی گئی اور اپنی اصل حالت
+                            میں ہے، تو آپ اسے تبدیل یا واپس کر سکتے ہیں۔</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>ٹوپیوں کے سائز کیسے منتخب کیے جا سکتے ہیں؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>آرڈر کرتے وقت آپ کو مختلف سائز (Small, Medium, Large) کے آپشنز ملیں گے۔ مزید رہنمائی کے لیے
+                            آپ ہماری کسٹمر سپورٹ سے رابطہ کر سکتے ہیں۔</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="newsletter" class="section-padding">
+        <div class="container">
+            <div class="newsletter-content" data-aos="zoom-in">
+                <h2>ہماری اپڈیٹس اور آفرز حاصل کریں</h2>
+                <p>نئی مصنوعات اور خصوصی ڈسکاؤنٹس کے بارے میں جاننے کے لیے ہمارے نیوز لیٹر کو سبسکرائب کریں۔</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="اپنا ای میل درج کریں..." required>
+                    <button type="submit" class="btn btn-primary">سبسکرائب کریں</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-darker">
+        <div class="footer-top-border"></div>
+        <div class="container footer-content">
+            <!-- Col 1: Brand Info -->
+            <div class="footer-col brand-col" data-aos="fade-up" data-aos-delay="100">
+                <img src="images/aro_store_premium_logo.png" alt="ARO Store Premium Logo" class="footer-logo">
+                <p class="footer-desc">اے آر او سٹور (ARO Store) روایات اور وقار کا ایک خوبصورت سنگم ہے۔ ہم دنیا بھر سے
+                    بہترین اور خالص ترین عطر، اور پریمیم درجے کی اسلامی ٹوپیاں آپ کی دہلیز تک پہنچاتے ہیں۔</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Col 2: Quick Links -->
+            <div class="footer-col links-col" data-aos="fade-up" data-aos-delay="200">
+                <h3>اہم لنکس</h3>
+                <ul>
+                    <li><a href="#hero"><i class="fas fa-chevron-left text-gold"></i> ہوم</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-left text-gold"></i> سروسز</a></li>
+                    <li><a href="#products"><i class="fas fa-chevron-left text-gold"></i> مصنوعات</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-left text-gold"></i> ہمارے بارے میں</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Customer Service -->
+            <div class="footer-col links-col" data-aos="fade-up" data-aos-delay="300">
+                <h3>کسٹمر سروس</h3>
+                <ul>
+                    <li><a href="#faq"><i class="fas fa-chevron-left text-gold"></i> عمومی سوالات</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-left text-gold"></i> شپنگ پالیسی</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-left text-gold"></i> واپسی کی پالیسی</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-left text-gold"></i> ٹریک آرڈر</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Contact & Newsletter -->
+            <div class="footer-col contact-col" data-aos="fade-up" data-aos-delay="400">
+                <h3>رابطہ کریں</h3>
+                <ul class="contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt text-gold"></i>
+                        <span>123 پریمیم سٹریٹ، برانڈ مال، لاہور، پاکستان</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt text-gold"></i>
+                        <span class="english-text">+92 300 1234567</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope text-gold"></i>
+                        <span class="english-text">info@arostore.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom glass-panel">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 <strong class="english-text text-gold">ARO Store</strong>. تمام حقوق محفوظ ہیں۔</p>
+                <div class="payment-methods">
+                    <span class="pm-text">محفوظ ادائیگیاں:</span>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="video-modal">
+        <div class="video-modal-content">
+            <span class="close-video">&times;</span>
+            <div class="video-wrapper">
+                <iframe id="promoVideo" src="promo_video.html" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
